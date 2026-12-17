@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0vftkjopbssgp.js"
+3:"/_next/static/chunks/3m5az26p-uqo1.js"
+4:I[64404,["$2","$3"],"AppProvider"]
+5:I[64404,["$2","$3"],"Shell"]
+6:I[39756,["$2","$3"],"default"]
+7:"/_next/static/chunks/3rv1r08bav0pr.js"
+8:I[8821,["$2","$3","$7"],"default"]
+9:I[37457,["$2","$3"],"default"]
+a:I[22016,["$2","$3"],""]
+f:"/_next/static/chunks/1ax_j_qswdjlz.js"
+10:"/_next/static/chunks/2up3f-23vrhe0.js"
+11:"/_next/static/chunks/271qp2t6huzg_.js"
+12:I[44255,["$2","$3","$f","$10","$11"],"Course"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1c:"/_next/static/chunks/0m2fxgzhp9nlz.js"
+1d:I[53348,["$2","$3","$1c"],"default"]
+:HL["/_next/static/chunks/31cyu6k67xt5r.css","style"]
+:HL["/_next/static/media/449ca871b3feda0d-s.p.40cuxcnm0oaf2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/99a2019bdfa8519b-s.p.176arc174-8zp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+c:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/1ax_j_qswdjlz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2up3f-23vrhe0.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/271qp2t6huzg_.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":"course","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qe"}]]
+b:[["children",{"s":"english","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","english","course"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/31cyu6k67xt5r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0vftkjopbssgp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3m5az26p-uqo1.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"_0Hd1FG_variable OiBWeG_variable antialiased","children":["$","body",null,{"className":"min-h-dvh font-sans","children":["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$8","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/3rv1r08bav0pr.js","async":true,"nonce":"$undefined"}]],"template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto flex min-h-[60dvh] max-w-md flex-col items-center justify-center gap-4 p-6 text-center","children":[["$","div",null,{"className":"text-5xl","children":"🪐"}],["$","h1",null,{"className":"text-xl font-bold","children":"Такой страницы нет"}],["$","p",null,{"className":"text-slate-400","children":"Ссылка устарела или набрана с ошибкой."}],["$","$La",null,{"href":"/","className":"btn-glow w-full","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/31cyu6k67xt5r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"RZHWJNAt2WdgfQxGyCu7o"}
+c:C
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#090B10"}]]
+1e:I[27201,["$2","$3"],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"Курс английского A1–C1 — Орбита"}],["$","meta","1",{"name":"description","content":"10 минут в день: алгебра, геометрия, английский, информатика и русский с адаптивной сложностью."}],["$","meta","2",{"name":"application-name","content":"Орбита"}],["$","link","3",{"rel":"manifest","href":"/manifest.json","crossOrigin":"$undefined"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Орбита — подготовка к ОГЭ и ЕГЭ"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","7",{"property":"og:title","content":"Орбита — подготовка к ОГЭ и ЕГЭ"}],["$","meta","8",{"property":"og:description","content":"10 минут в день: все предметы ОГЭ и ЕГЭ, английский A1–C1, справочник и рулетка."}],["$","meta","9",{"property":"og:site_name","content":"Орбита"}],["$","meta","10",{"property":"og:locale","content":"ru_RU"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary"}],["$","meta","13",{"name":"twitter:title","content":"Орбита — подготовка к ОГЭ и ЕГЭ"}],["$","meta","14",{"name":"twitter:description","content":"10 минут в день: все предметы ОГЭ и ЕГЭ, английский A1–C1, справочник и рулетка."}],["$","link","15",{"rel":"icon","href":"/favicon.ico?favicon.2tgbwq7mct02u.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","16",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png"}],["$","$L1e","17",{}]]

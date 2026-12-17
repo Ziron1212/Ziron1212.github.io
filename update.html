@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Орбита переехала</title>
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #090b10; color: #e2e8f0; font-family: system-ui, sans-serif; }
+    main { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; box-sizing: border-box; }
+    .ico { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 40px rgba(59, 130, 246, 0.35); }
+    p { color: #94a3b8; margin: 0; max-width: 330px; line-height: 1.5; }
+    a { display: block; width: 100%; max-width: 330px; box-sizing: border-box; padding: 14px 20px; border-radius: 16px; color: #fff; font-weight: 700; text-decoration: none; }
+    .main { background: linear-gradient(135deg, #3b82f6, #8b5cf6); box-shadow: 0 0 24px rgba(59, 130, 246, 0.5); margin-top: 8px; }
+    .alt { border: 1px solid #334155; }
+    small { color: #64748b; max-width: 330px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <!-- Vercel sends Android WebViews here (next.config.ts): the old APK opens *.vercel.app, which is slow in Russia,
+       and cannot open github.io inside itself. The links leave the app, so they open in the browser. -->
+  <main>
+    <img class="ico" src="/icons/icon-192.png" alt="Орбита" />
+    <h1 style="margin:0;font-size:22px">Орбита переехала — теперь быстрее</h1>
+    <p>Эта версия приложения устарела. Скачай новую: она грузится в разы быстрее.</p>
+    <a class="main" href="https://ziron1212.github.io/download/antigravity-prep.apk">Скачать новое приложение</a>
+    <a class="alt" href="https://ziron1212.github.io/">Открыть сайт в браузере</a>
+    <small>Если телефон пишет «Приложение не установлено», сначала удали старую Орбиту, потом установи новую. Прогресс хранится в аккаунте и никуда не денется.</small>
+  </main>
+</body>
+</html>
